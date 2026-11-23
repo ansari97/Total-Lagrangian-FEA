@@ -1,3 +1,4 @@
 meshes/
 runs/
 inputs/csv*/
+.ipynb_checkpoints/
